@@ -32,7 +32,9 @@ class ConfigError(ValueError):
     """Диагностика с координатами исходной конструкции."""
 
     def __init__(self, token, message):
-        super().__init__(f"строка {token.line}, столбец {token.column}: {message}")
+        super().__init__(
+            f"строка {token.line}, столбец {token.column}: {message}"
+        )
 
 
 def tokenize(source):

@@ -165,4 +165,6 @@ def parse(source):
     try:
         return parser.parse()
     except RecursionError as error:
-        raise ConfigError(parser.current, "слишком глубокая вложенность") from error
+        raise ConfigError(
+            parser.current, "слишком глубокая вложенность"
+        ) from error
